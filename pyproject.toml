@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "openai-agents-agent-memory-mini"
+version = "0.1.0"
+description = "OpenAI Agents SDK session backend for agent-memory-mini: local-first conversation history, no server, no API key"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Umesh Tharuka Malaviarachchi" }]
+dependencies = [
+    "agent-memory-mini>=0.9.0",
+    "openai-agents>=0.2",
+]
+keywords = ["openai-agents", "memory", "agent", "local-first", "session"]
+
+[project.urls]
+Homepage = "https://github.com/Xylos-Labs/agent-memory-mini"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/openai_agents_agent_memory_mini"]
